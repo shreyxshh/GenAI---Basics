@@ -6,3 +6,5 @@ langchain
 langchain-groq
 mistralai
 langchain-mistralai
+pydantic
+langchain_classic
