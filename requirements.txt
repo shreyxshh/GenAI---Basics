@@ -8,3 +8,4 @@ mistralai
 langchain-mistralai
 pydantic
 langchain_classic
+langchain-tavily
